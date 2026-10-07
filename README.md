@@ -8,6 +8,9 @@
   <a href="https://divinyan.com/resnets-route-without-routers">
     <img src="https://img.shields.io/badge/Project-Page-4285F4?style=flat-square" alt="Project Page">
   </a>
+  <a href="https://arxiv.org/html/2610.02907v1">
+    <img src="https://img.shields.io/badge/arXiv-2610.02907-b31b1b?style=flat-square" alt="arXiv 2610.02907">
+  </a>
 </p>
 
 <p align="center">
@@ -55,6 +58,7 @@ higher-order interactions.
 
 ## News
 
+- **2026-10-02:** Our paper is now available on [arXiv](https://arxiv.org/html/2610.02907v1).
 - **2026-10-01:** Project page released at [Project Page](https://divinyan.com/resnets-route-without-routers).
 - **2026-09-26:** Code released.
 
