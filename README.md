@@ -5,12 +5,8 @@
 <h1 align="center">Do ResNets Route? Sparse Interaction Experts in Residual Networks</h1>
 
 <p align="center">
-  <a href="https://divinyan.com/resnets-route-without-routers">
-    <img src="https://img.shields.io/badge/Project-Page-4285F4?style=flat-square" alt="Project Page">
-  </a>
-  <a href="https://arxiv.org/html/2610.02907v1">
-    <img src="https://img.shields.io/badge/arXiv-2610.02907-b31b1b?style=flat-square" alt="arXiv 2610.02907">
-  </a>
+  <a href="https://divinyan.com/resnets-route-without-routers"><img src="https://img.shields.io/badge/Project-Page-4285F4?style=flat" alt="Project Page"></a>
+  <a href="https://arxiv.org/html/2610.02907v1"><img src="https://img.shields.io/badge/arXiv-2610.02907-b31b1b?style=flat" alt="arXiv 2610.02907"></a>
 </p>
 
 <p align="center">
