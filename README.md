@@ -19,7 +19,7 @@
   <strong>Kaijie Chen<sup>3</sup></strong>&nbsp;&nbsp;
   <strong>Bo Li<sup>1</sup></strong>&nbsp;&nbsp;
   <strong>Jinghao Zhang<sup>4</sup></strong>&nbsp;&nbsp;
-  <strong>Mu Miao<sup>5</sup></strong><br>
+  <strong>Miao Xu<sup>5</sup></strong><br>
   <sup>1</sup>Fudan University&nbsp;&nbsp;
   <sup>2</sup>University of Washington&nbsp;&nbsp;
   <sup>3</sup>Tongji University<br>
@@ -192,7 +192,7 @@ If you find this work useful, please cite:
 ```bibtex
 @article{yan2026resnetsroute,
   title   = {Do ResNets Route? Sparse Interaction Experts in Residual Networks},
-  author  = {Yan, Liang and Chen, Siying and Chen, Kaijie and Li, Bo and Zhang, Jinghao and Miao, Mu},
+  author  = {Yan, Liang and Chen, Siying and Chen, Kaijie and Li, Bo and Zhang, Jinghao and Xu, Miao},
   journal = {arXiv preprint},
   year    = {2026}
 }
